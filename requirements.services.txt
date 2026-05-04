@@ -22,7 +22,7 @@ python-multipart==0.0.20
 # Forecasting & Analytics
 scikit-learn==1.6.1
 statsmodels==0.14.0
-scipy==1.11.4
+scipy==1.13.1
 
 # Monitoring & Logging
 python-json-logger==4.0.0
