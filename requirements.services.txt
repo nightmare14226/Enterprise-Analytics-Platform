@@ -4,7 +4,7 @@
 # Core Data Processing
 pandas==2.0.3
 numpy==2.0.2
-pyarrow==14.0.1
+pyarrow==21.0.0
 
 # Database
 psycopg2-binary==2.9.12
